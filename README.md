@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Moved to [`open-agent-kernel/terraform-azurerm-ak-common`](https://github.com/open-agent-kernel/terraform-azurerm-ak-common); registry source `open-agent-kernel/ak-common/azurerm`. This repository is archived and gets no new versions.
+
 # Open Agent Kernel - Azure Common Infrastructure Modules
 
 A collection of reusable Terraform modules for building Azure infrastructure, optimized for serverless and containerized applications.
